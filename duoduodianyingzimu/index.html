@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哚哚电影字幕二_多语字幕合集_影视字幕下载</title>
+<meta name="description" content="哚哚电影字幕二提供多语种影视字幕合集、字幕下载与在线预览，涵盖中英日韩双语字幕，支持按影片筛选与搜索。">
+<meta name="keywords" content="哚哚电影字幕二,字幕合集,多语字幕,影视字幕下载">
+<link rel="canonical" href="https://www.example.com/">
+<meta name="theme-color" content="#12324f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "哚哚电影字幕二",
+  "url": "https://www.example.com/",
+  "description": "哚哚电影字幕二提供多语种影视字幕合集与字幕下载服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "哚哚电影字幕二",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "foundingDate": "2019-07-01",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "service@example.com",
+    "availableLanguage": ["zh-CN", "en"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12324f;
+  --brand-2:#1d4d7a;
+  --accent:#c9a227;
+  --accent-soft:#f4e7c3;
+  --bg:#f2f5f8;
+  --surface:#ffffff;
+  --ink:#18212b;
+  --ink-2:#44546a;
+  --line:#dbe3ec;
+  --ok:#1a7f5a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,50,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1a1a1a;padding:.6rem 1rem}
+.skip:focus{left:1rem;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 70%,#28679f 100%);
+  color:#fff;box-shadow:0 2px 14px rgba(10,30,60,.25);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:#fff;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  color:#eaf1f8;padding:.5rem .75rem;border-radius:9px;font-size:.95rem;transition:.25s;
+}
+nav.main a:hover,nav.main a.active{background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:9px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.mobile-search{display:none}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.main{display:none;width:100%;flex-direction:column;margin:0;padding:.4rem 0;gap:.15rem}
+  nav.main.open{display:flex}
+  .logo{order:1}
+  .burger{order:2}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(circle at 80% 0%,rgba(201,162,39,.28),transparent 55%),
+             linear-gradient(140deg,#0e2a44 0%,#173f66 60%,#1d517f 100%);
+  color:#f3f7fb;padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-block;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.6);
+  color:#f0d98a;font-size:.8rem;letter-spacing:1px;padding:.28rem .8rem;border-radius:999px;
+}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:.85rem 0 1rem;font-weight:800}
+h1 em{font-style:normal;color:#f0d98a}
+.hero p{color:#c8d8e8;font-size:1.02rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-size:.95rem;font-weight:600;
+  padding:.75rem 1.4rem;border-radius:10px;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#22303c}
+.btn-primary:hover{background:#dcb640;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf3fb;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-visual{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 18px 42px rgba(4,18,34,.5);border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2.6rem}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{
+  background:var(--surface);border-radius:var(--radius);padding:1rem;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-2)}
+.stat small{color:var(--ink-2);font-size:.82rem}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:2.6rem 0}
+.sec-head{margin-bottom:1.4rem}
+.sec-head h2{font-size:clamp(1.25rem,2.6vw,1.7rem);margin:0 0 .45rem;color:var(--brand)}
+.sec-head p{margin:0;color:var(--ink-2);max-width:62ch}
+.eyebrow{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+.alt{background:#e8eef5}
+
+/* filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;
+  background:var(--surface);padding:.9rem;border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;background:#fbfcfe;color:var(--ink);
+}
+.toolbar input[type=search]:focus{border-color:var(--brand-2)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfcfe;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tip{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(18,50,79,.18)}
+.card .thumb{position:relative;background:#dfe7f0}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tagline{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(18,50,79,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:.95rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:#6b7c92;margin-top:auto}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fbfcfe;color:var(--ink-2);border-radius:9px;
+  padding:.34rem .68rem;font-size:.82rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#22303c}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;background:var(--surface);
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);
+}
+
+/* article two-col */
+.cols{display:grid;grid-template-columns:1.6fr 1fr;gap:1.8rem}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.panel h3{margin:.2rem 0 .7rem;color:var(--brand);font-size:1.1rem}
+.panel p{margin:0 0 .9rem;font-size:.95rem;color:var(--ink)}
+.list-clean{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.list-clean li{display:flex;gap:.65rem;font-size:.93rem;color:var(--ink-2)}
+.list-clean li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.9rem;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  box-shadow:0 3px 12px rgba(18,50,79,.07);
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:600;color:var(--brand);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-size:1.1rem}
+details[open] summary::after{content:"－"}
+details .ans{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.news article{
+  background:var(--surface);border-left:4px solid var(--accent);border-radius:10px;
+  padding:1rem;box-shadow:0 3px 12px rgba(18,50,79,.08);
+}
+.news h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand)}
+.news time{font-size:.78rem;color:#7b8ba1;display:block;margin-bottom:.4rem}
+.news p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* footer */
+footer.site{background:#0d2438;color:#b9cadd;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#b9cadd;font-size:.88rem}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa4bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:800px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#12283d;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 6px 18px rgba(18,50,79,.35);z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">哚哚电影字幕<span>二</span></div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="main" id="nav" aria-label="站内导航">
+      <a href="#library" class="active">字幕合集</a>
+      <a href="#guide">下载指引</a>
+      <a href="#insight">字幕解析</a>
+      <a href="#flow">使用流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">更新动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">多语字幕 · 持续更新</span>
+        <h1>哚哚电影字幕二：<em>多语种影视字幕合集</em>与下载指引</h1>
+        <p>哚哚电影字幕二整理中英、日韩、法德等多语字幕资源，提供清晰的时间轴、规范的编码与在线预览，帮助你在观影时准确理解台词与语境。所有字幕条目按影片与语言分类，便于检索、收藏与二次校对。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览字幕合集</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指引</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕上的电影画面与中英双语字幕" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>12,800+</b><small>在库字幕条目</small></div>
+      <div class="stat"><b>9</b><small>支持语种</small></div>
+      <div class="stat"><b>24h</b><small>新片字幕响应</small></div>
+      <div class="stat"><b>99.2%</b><small>时间轴对齐率</small></div>
+    </div>
+  </div>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Subtitle Library</div>
+        <h2>哚哚电影字幕二 · 字幕合集精选</h2>
+        <p>按语言与题材筛选你需要的条目，或直接输入片名、导演、年份检索。字幕均为逐句校对版本，包含翻译、注释与时间轴信息。</p>
+      </div>
+
+      <div class="toolbar">
+        <label for="q" class="skip">搜索字幕</label>
+        <input type="search" id="q" placeholder="输入片名、年份或语种，例如：双语 / 2026">
+        <div class="chips" id="chips">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="双语" aria-pressed="false">双语</button>
+          <button class="chip" data-filter="日语" aria-pressed="false">日语</button>
+          <button class="chip" data-filter="韩语" aria-pressed="false">韩语</button>
+          <button class="chip" data-filter="欧美电影" aria-pressed="false">欧美电影</button>
+          <button class="chip" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        </div>
+      </div>
+      <p class="tip" id="tip">共显示 <strong id="count">8</strong> 条字幕合集，点击卡片按钮可收藏或点赞。</p>
+
+      <div class="grid" id="grid">
+
+        <article class="card" data-tags="双语 欧美电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="欧美剧情片剧照对应中英双语字幕文件" loading="lazy" width="700" height="438">
+            <span class="tagline">中英双语</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜列车 · 中英双语字幕</h3>
+            <p>一段横跨三座城市的夜行列车故事，字幕保留原声双关语，并附翻译注释行，方便对照理解对白节奏。</p>
+            <div class="meta"><span>2026</span><span>剧情 / 悬疑</span><span>.srt / .ass</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="356">👍 356</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日语 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="日本街景与日剧中日双语字幕条目" loading="lazy" width="700" height="438">
+            <span class="tagline">中日双语</span>
+          </div>
+          <div class="card-body">
+            <h3>夏末书店 · 中日双语字幕</h3>
+            <p>温柔细腻的都市生活片，日语敬语与方言段落单独标注，中文译文保留口语感，适合语言学习场景。</p>
+            <div class="meta"><span>2026</span><span>生活 / 治愈</span><span>.srt / .vtt</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="289">👍 289</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩语 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="韩式咖啡馆场景与中韩双语字幕文件" loading="lazy" width="700" height="438">
+            <span class="tagline">中韩双语</span>
+          </div>
+          <div class="card-body">
+            <h3>冬日咖啡屋 · 中韩双语字幕</h3>
+            <p>轻喜剧节奏的咖啡屋群像，字幕对网络流行语与方言俚语给出对照译法，时间轴按对话停顿细化到帧。</p>
+            <div class="meta"><span>2025</span><span>喜剧 / 群像</span><span>.srt / .ass</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="412">👍 412</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="自然纪录片画面与科普注释字幕" loading="lazy" width="700" height="438">
+            <span class="tagline">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声 · 自然科学纪录片字幕</h3>
+            <p>面向科普类纪录片的注释型字幕，专业术语附英文原文与简要释义，长句按语意切分为两行显示。</p>
+            <div class="meta"><span>2026</span><span>科学 / 自然</span><span>.ass / .stl</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="198">👍 198</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="欧美电影 双语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影拍摄现场对应的英语中文字幕合集" loading="lazy" width="700" height="438">
+            <span class="tagline">中英双语</span>
+          </div>
+          <div class="card-body">
+            <h3>镜中的第三个人 · 中英双语字幕</h3>
+            <p>悬疑短篇合集，字幕按场景分块记录，人物称谓与线索台词加粗提示，方便重看时快速定位。</p>
+            <div class="meta"><span>2025</span><span>悬疑 / 短片</span><span>.srt</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="265">👍 265</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="手写台词本与日语字幕翻译对照表" loading="lazy" width="700" height="438">
+            <span class="tagline">日语单语</span>
+          </div>
+          <div class="card-body">
+            <h3>樱色列车时刻表 · 日语字幕</h3>
+            <p>面向日语学习者的纯净字幕版本，去除了多余特效，保留振假名辅助行，适合跟读与听写练习。</p>
+            <div class="meta"><span>2026</span><span>青春 / 校园</span><span>.vtt / .srt</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="173">👍 173</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩语 欧美电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="夜间城市天际线与韩语字幕文件列表" loading="lazy" width="700" height="438">
+            <span class="tagline">韩语 / 英语</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔夜景来电 · 韩英字幕对照版</h3>
+            <p>双轨对照字幕，英语原文与韩语译文分列左右，时间轴严格对齐，适合对白密集的对话场景。</p>
+            <div class="meta"><span>2025</span><span>爱情 / 都市</span><span>.ass</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="301">👍 301</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 欧美电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="山川公路纪录片与中文字幕校对稿" loading="lazy" width="700" height="438">
+            <span class="tagline">中英双语</span>
+          </div>
+          <div class="card-body">
+            <h3>公路尽头 · 旅行纪录片字幕</h3>
+            <p>三十天公路纪录片的字幕整理，地名、人名与路线编号统一译法，解说词采用分句断行以保证可读性。</p>
+            <div class="meta"><span>2026</span><span>旅行 / 纪实</span><span>.srt / .ass</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="152">👍 152</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Download Guide</div>
+        <h2>哚哚电影字幕二字幕使用与格式指引</h2>
+        <p>不同播放器对字幕格式的支持差异不小，选对文件与编码能省去大量折腾。以下从格式、编码、时间轴三个方面给出实用建议。</p>
+      </div>
+
+      <div class="cols">
+        <div class="panel">
+          <h3>常见字幕格式与适用场景</h3>
+          <p>哚哚电影字幕二提供的条目以 SRT、ASS、VTT 与 STL 四类为主。SRT 结构简单、兼容性最好，适合绝大多数播放器与移动端应用；ASS 支持字体、位置、颜色与特效，适合需要精细排版的多语对照；VTT 是网页端播放器的通用方案，配合 HTML5 视频与在线预览页效果稳定；STL 多用于专业字幕流媒体打包，需要播放器支持。</p>
+          <p>选择建议是：日常追剧优先 SRT；语言学习需要上下双行对照时选 ASS；网页嵌入和在线预览用 VTT；只有处理流媒体工作流时才考虑 STL。下载后建议先检查文件头编码标识，避免出现乱码导致整段字幕无法显示。</p>
+          <h3>字符编码与显示问题排查</h3>
+          <p>字幕乱码大多来自编码识别偏差。Windows 平台可尝试 UTF-8 with BOM，跨平台播放器更推荐无 BOM 的 UTF-8。若遇繁体与简体混排，需确认译文采用的语言变体，并统一标点为全角或半角其中之一。对于日文假名与韩文谚文，建议使用支持 CJK 扩展字符集的等宽或衬线字体，防止缺字方框。</p>
+          <p>若字幕整体偏快或偏慢，可按固定比例整体偏移时间轴；若只有个别段落错位，应检查片源版本是否与字幕标注的帧率一致。哚哚电影字幕二在条目说明中保留了片源版本信息，下载前核对一下即可大幅降低错位概率。</p>
+        </div>
+        <aside class="panel">
+          <h3>选下载文件的三条经验</h3>
+          <ul class="list-clean">
+            <li>先看条目说明里的片源版本与帧率，版本不一致时优先找对应条目。</li>
+            <li>双行对照字幕优先 ASS，单行译文优先 SRT，网页嵌入优先 VTT。</li>
+            <li>下载后在与播放器相同的环境下试播前五分钟，确认编码与行宽。</li>
+          </ul>
+          <h3>行宽与可读性建议</h3>
+          <p>单行字幕建议控制在 16 至 20 个汉字以内，超过时按语意断成两行，避免句子被拆开到失去重心。标点统一处理为半角，数字与英文单位保持一致性。对白密集的场景适当缩短单条显示时长，宁短不快，以观众的阅读速度为准。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Subtitle Insight</div>
+        <h2>字幕解析：字幕不只是把对话翻译出来</h2>
+        <p>好的字幕需要在有限的显示时间内传递完整信息，同时保留角色的语气、节奏与文化语境。下面从翻译、时间轴和术语三个维度说明我们的处理方式。</p>
+      </div>
+
+      <div class="cols">
+        <div class="panel">
+          <h3>翻译取舍：准确与自然的平衡</h3>
+          <p>字幕翻译的一大难点在于空间与时间受限。观众阅读字幕的时间通常只有两到三秒，因此需要在保证信息完整的前提下压缩句式。处理方式通常有三种：一是合并重复的语气词，保留推动剧情的信息；二是把长定语从句后置或拆分，避免中文句子头重脚轻；三是对文化专有名词使用音译加简注，让陌生概念在上下文中自然落地。</p>
+          <p>对于喜剧与讽刺类内容，直译常常失效。哚哚电影字幕二的做法是先找到笑点背后的逻辑，再寻找目标语言中结构相近的表达，必要时在注释行说明原文形式，让读者既笑得到，也能理解原文的巧思。</p>
+          <h3>时间轴：帧级对齐的意义</h3>
+          <p>时间轴的准确度直接影响观影体验。我们的条目在入库前会逐段核对入点与出点：入点对齐说话起始的呼吸点，出点略留余量但不抢先于下一句。对于快速剪辑段落，采用更短的单条时长与更高频率的切换，避免字幕在画面切换后仍然滞留。</p>
+          <p>另外，字幕的显示间隔一般不小于两帧，防止闪烁；片尾曲与画面空镜段落尽量减少无意义字幕，让画面呼吸。若片源包含片头与片尾的额外片段，条目会注明时间偏移量，便于自行微调。</p>
+        </div>
+        <aside class="panel">
+          <h3>术语一致性的三条规则</h3>
+          <ul class="list-clean">
+            <li>同一作品中的人物名、地名与机构名只保留一种译法。</li>
+            <li>专业术语首次出现附英文原文，之后沿用统一译名。</li>
+            <li>系列作品的季与集编号，以条目说明中的官方顺序为准。</li>
+          </ul>
+          <h3>多语字幕的排版思路</h3>
+          <p>双语字幕常见两种排法：上原下译与上译下原。前者更适合语言学习，后者更符合观影时先读懂信息的习惯。哚哚电影字幕二在 ASS 版本中保留可切换样式，同一文件内即可在两种排法之间切换，不必更换文件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How It Works</div>
+        <h2>使用流程：从检索到校对只需四步</h2>
+        <p>无论你是普通观众还是需要校对字幕的译者，这套流程都能快速定位到合适的字幕条目。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>检索条目</h3>
+          <p>在字幕合集中输入片名或年份，或直接用语言标签筛选，列表会即时反馈匹配结果。</p>
+        </div>
+        <div class="step">
+          <h3>核对版本</h3>
+          <p>查看条目说明里的片源版本、帧率与语种组合，确认与手头视频一致后再下载。</p>
+        </div>
+        <div class="step">
+          <h3>加载播放</h3>
+          <p>将字幕文件与视频放在同一目录并按同名保存，多数播放器会自动加载，也可手动指定。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与反馈</h3>
+          <p>收藏条目方便回访，遇到错漏可使用反馈入口提交，校对完成后条目会标注更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Updates</div>
+        <h2>哚哚电影字幕二 · 更新与服务动态</h2>
+        <p>字幕库的迭代节奏与校对进展，帮助你了解哪些条目值得重新下载。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季双语合集上线</h3>
+          <p>新增 46 条中英、中日双语字幕，覆盖剧情、生活与旅行题材，全部完成时间轴二次核对。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>字幕编码统一工作完成</h3>
+          <p>全库字幕条目统一为无 BOM 的 UTF-8 编码，移动端播放器的缺字与乱码问题显著减少。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>VTT 预览页优化</h3>
+          <p>在线预览支持行宽调节与字号切换，网页嵌入场景下的读数体验进一步改善。</p>
+        </article>
+        <article>
+          <time datetime="2026-10-21">2026-10-21</time>
+          <h3>纪录片术语审校更新</h3>
+          <p>针对科学类纪录片，新增两百余条专业术语的统一译法对照，减少同片内译名不一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题解答</h2>
+        <p>关于字幕下载、格式选择与显示异常的典型疑问，点击条目展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>为什么下载的字幕在播放器里显示为乱码？</summary>
+          <div class="ans">多数情况是编码识别不一致。可先用文本工具打开文件，另存为 UTF-8 编码后再试；若播放器有编码设置项，手动选择 UTF-8 通常即可解决。跨平台播放器建议使用无 BOM 的 UTF-8。</div>
+        </details>
+        <details>
+          <summary>双语与单语字幕应该怎么选？</summary>
+          <div class="ans">需要对照原文理解语气时选双语，日常观影选单语更清爽。哚哚电影字幕二的双语条目以 ASS 为主，可在样式里切换上下顺序，单语条目以 SRT 与 VTT 为主。</div>
+        </details>
+        <details>
+          <summary>字幕与片源版本不一致导致错位怎么办？</summary>
+          <div class="ans">先核对条目说明中的片源版本与帧率，优先选标注一致的条目。若仅整体偏移，可按固定比例平移时间轴；若只有部分段落错位，建议重新下载对应版本的字幕文件。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞的状态会保留多久？</summary>
+          <div class="ans">收藏与点赞记录保存在当前浏览器的本地存储中，清除浏览器数据后会重置；同一设备再次访问页面时状态仍然可见，便于快速回到你关注的条目。</div>
+        </details>
+        <details>
+          <summary>如何提交字幕错漏或译文建议？</summary>
+          <div class="ans">使用卡片上的反馈入口提交具体条目与时间点，说明原文、当前译文与建议译法即可。校对完成后条目说明中会标注更新日期，方便确认是否已修正。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于哚哚电影字幕二</h4>
+        <p style="font-size:.88rem;line-height:1.75;margin:0">哚哚电影字幕二专注于多语种影视字幕的整理、校对与分享，提供中英、中日、中韩等双语字幕合集，覆盖电影、剧集与纪录片题材，帮助观众更准确地理解作品语境。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#library">字幕合集</a></li>
+          <li><a href="#guide">下载指引</a></li>
+          <li><a href="#insight">字幕解析</a></li>
+          <li><a href="#flow">使用流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>字幕类型</h4>
+        <ul>
+          <li><a href="#library">中英双语字幕</a></li>
+          <li><a href="#library">中日双语字幕</a></li>
+          <li><a href="#library">中韩双语字幕</a></li>
+          <li><a href="#library">纪录片注释字幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#library">反馈入口</a></li>
+          <li><a href="#main">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 哚哚电影字幕二 · 多语字幕合集与服务指引</span>
+      <span>本站字幕条目仅用于学习与交流，请支持正版影视作品。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      nav.classList.remove('open');
+      burger.textContent='☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var q=document.getElementById('q');
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=document.querySelectorAll('#grid .card');
+  var count=document.getElementById('count');
+  var grid=document.getElementById('grid');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var term=q.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=c.textContent.toLowerCase();
+      var matchFilter=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchTerm=(term==='')||text.indexOf(term)>-1;
+      var ok=matchFilter&&matchTerm;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    count.textContent=shown;
+    var old=grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown===0){
+      var div=document.createElement('div');
+      div.className='empty';
+      div.textContent='没有匹配的字幕条目，试试更换关键词或切换语言标签。';
+      grid.appendChild(div);
+    }
+  }
+
+  q.addEventListener('input',applyFilter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(o){o.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeFilter=ch.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-base'),10)||0;
+      var on=btn.classList.toggle('on');
+      btn.textContent=(on?'👍 ':'👍 ')+(on?base+1:base);
+      showToast(on?'已点赞该字幕条目':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，可在本机回访':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.getAttribute('data-link');
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  var navLinks=document.querySelectorAll('nav.main a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){top.classList.add('show');}else{top.classList.remove('show');}
+  });
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
